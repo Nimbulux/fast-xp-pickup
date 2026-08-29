@@ -13,3 +13,8 @@ description: "A utility plugin to remove XP orb pickup delays, hopefully improvi
 author: "exstrasilly (xnnie)"
 main: "net.exstrasilly.fastxppickup.FastXPPickupPlugin"
 api-version: "1.19"
+
+permissions:
+  fastxppickup.pickup:
+    description: "Allows the holder to pick up XP orbs ignoring the delay. By default all players have it."
+    default: true
